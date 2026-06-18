@@ -1,0 +1,15 @@
+{
+    "version": "0.8.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/utkarshrai2811/proxima/releases/download/v0.8.0/proxima_0.8.0_windows_amd64.zip",
+            "bin": [
+                "proxima.exe"
+            ],
+            "hash": "034ac7fbcd67894dc44282d0fc21c9233c35ea11f44ff28983d31de49d1536ea"
+        }
+    },
+    "homepage": "https://github.com/utkarshrai2811/proxima",
+    "license": "MIT",
+    "description": "Open-source HTTP toolkit for security research"
+}
